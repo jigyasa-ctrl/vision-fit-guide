@@ -62,12 +62,12 @@ const Dashboard = () => {
       transition={{ duration: 0.3 }}
     >
       <Layout>
-        <div className="container py-8">
+        <div className="container py-8 bg-[#f4dc95]">
           <h1 className="text-3xl font-bold mb-6">Daily Dashboard</h1>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {/* Calorie Summary */}
-            <Card className="border-4 fitvision-border border-yellow-400">
+            <Card className="border-4 fitvision-border">
               <CardHeader className="pb-2">
                 <CardTitle className="text-lg">Daily Calories</CardTitle>
               </CardHeader>
@@ -90,7 +90,7 @@ const Dashboard = () => {
             </Card>
             
             {/* Macros Summary */}
-            <Card className="border-4 fitvision-border border-yellow-400">
+            <Card className="border-4 fitvision-border">
               <CardHeader className="pb-2">
                 <div className="flex justify-between items-center">
                   <CardTitle className="text-lg">Macro Nutrients</CardTitle>
@@ -120,7 +120,7 @@ const Dashboard = () => {
             </Card>
             
             {/* Goal Progress */}
-            <Card className="border-4 fitvision-border border-yellow-400">
+            <Card className="border-4 fitvision-border">
               <CardHeader className="pb-2">
                 <div className="flex justify-between items-center">
                   <CardTitle className="text-lg">
@@ -175,18 +175,23 @@ const Dashboard = () => {
             ) : (
               <div className="space-y-8">
                 {/* Categories of meals */}
-                <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-                  {breakfastMeals.length > 0 && (
-                    <div>
-                      <h3 className="text-lg font-medium mb-2 flex items-center gap-2">
+                <h3 className="text-lg font-medium mb-2 flex items-center gap-2">
                         <span>🍳</span> Breakfast
                       </h3>
-                      <div className="space-y-4">
+                <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                  {breakfastMeals.length > 0 && (
+                    // <div>
+                    // <div className="space-y-4">
+                    <>
+
                         {breakfastMeals.map((meal, index) => (
+
                           <MealCard key={`breakfast-${index}`} meal={meal} />
                         ))}
-                      </div>
-                    </div>
+                        </>
+                          // </div>
+                     
+                    // </div>
                   )}
                   
                   {lunchMeals.length > 0 && (

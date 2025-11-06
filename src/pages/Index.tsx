@@ -186,7 +186,7 @@ const Index = () => {
             <Button 
               size="lg" 
               variant="outline" 
-              className="text-white border-white hover:bg-white hover:text-fit-blue text-lg px-8 py-6"
+              className="text-fit-blue border-white hover:bg-white hover:text-fit-blue text-lg px-8 py-6"
               asChild
             >
               <Link to="/register">

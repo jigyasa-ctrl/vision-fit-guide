@@ -25,7 +25,7 @@ const MealCard: React.FC<MealCardProps> = ({ meal }) => {
       animate={{ opacity: 1, scale: 1 }}
       transition={{ duration: 0.3 }}
     >
-      <Card className="border-4 overflow-hidden border-yellow-400 fitvision-border hover:shadow-md transition-shadow">
+      <Card className="border-4 overflow-hidden fitvision-border hover:shadow-md transition-shadow">
         <div className="relative">
           {meal.imageUrl && (
             <img 
@@ -60,7 +60,7 @@ const MealCard: React.FC<MealCardProps> = ({ meal }) => {
           </div>
         </CardHeader>
         
-        <CardContent className="pb-2">
+        <CardContent className="pb-2 h-[250px] overflow-y-auto">
           <div className="flex justify-between text-sm mb-2">
             <div className="flex flex-col">
               <span className="text-lg font-semibold">{meal.estimatedCalories} kcal</span>

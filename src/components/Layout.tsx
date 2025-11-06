@@ -21,7 +21,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
   };
   
   const navItems = [
-    { name: 'Home', path: '/', icon: <Home className="h-5 w-5" /> },
+    // { name: 'Home', path: '/', icon: <Home className="h-5 w-5" /> },
     { name: 'Dashboard', path: '/dashboard', icon: <Dumbbell className="h-5 w-5" /> },
     { name: 'Upload Meal', path: '/upload', icon: <Upload className="h-5 w-5" /> },
     { name: 'Profile', path: '/profile', icon: <User className="h-5 w-5" /> },
@@ -131,7 +131,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
       </header>
 
       {/* Desktop Sidebar */}
-      <div className="hidden lg:flex h-screen">
+      <div className="hidden lg:flex h-screen bg-[#f4dc95]">
         <aside className="w-64 border-r flex flex-col h-full">
           <div className="p-4 border-b">
             <Link to="/" className="flex items-center gap-2">
